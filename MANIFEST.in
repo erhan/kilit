@@ -1,0 +1,33 @@
+# Include essential files
+include README.md
+include LICENSE
+include CHANGELOG.md
+include pyproject.toml
+
+# Include source code
+recursive-include src/kilit *.py
+
+# Exclude unwanted files
+global-exclude *.pyc
+global-exclude *.pyo
+global-exclude *.pyd
+global-exclude __pycache__
+global-exclude .DS_Store
+global-exclude .git*
+global-exclude .pytest_cache
+global-exclude .ruff_cache
+global-exclude *.egg-info
+global-exclude .coverage
+global-exclude htmlcov
+global-exclude dist
+global-exclude build
+global-exclude .venv
+global-exclude venv
+global-exclude ENV
+global-exclude __MACOSX
+
+# Exclude development files
+exclude .gitignore
+exclude PUBLISHING.md
+recursive-exclude examples *
+recursive-exclude .github *
